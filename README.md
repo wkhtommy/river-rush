@@ -2,7 +2,7 @@
 
 A fast, top-down boat racing game that runs in your browser. Steer down a winding river, dodge rocks, logs and buoys, and race up to two friends on the same keyboard.
 
-**▶ Play it here:** `https://<your-username>.github.io/<repo-name>/` *(replace with your GitHub Pages link)*
+**▶ Play it here:** `https://wkhtommy.github.io/river-rush/`
 
 No install, no download, no internet needed after it loads. It's a single `index.html` file.
 
